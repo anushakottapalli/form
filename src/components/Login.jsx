@@ -23,6 +23,8 @@ function Login() {
         alert("login successfull!!!!!");
         // redirect Home
         navigate("/")
+        setemail("");
+        setpassword("");
     }
 
   return (
